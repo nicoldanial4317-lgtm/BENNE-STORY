@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="BENNE STORY — Idli, Dosa, Coffee">
+  <defs>
+    <radialGradient id="espressoBadge" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#4F2A19" />
+      <stop offset="58%" stop-color="#3B1F12" />
+      <stop offset="100%" stop-color="#221008" />
+    </radialGradient>
+    <linearGradient id="brassGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D08A" />
+      <stop offset="50%" stop-color="#C8963E" />
+      <stop offset="100%" stop-color="#A67628" />
+    </linearGradient>
+    <linearGradient id="brassSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5DBA0" />
+      <stop offset="100%" stop-color="#C8963E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Espresso Circular Emblem -->
+  <circle cx="128" cy="128" r="122" fill="url(#espressoBadge)" />
+  <circle cx="128" cy="128" r="120" fill="none" stroke="url(#brassGold)" stroke-width="3" />
+  <circle cx="128" cy="128" r="113" fill="none" stroke="#E8C57B" stroke-width="1" stroke-dasharray="2 5.5" opacity="0.72" />
+
+  <!-- Top Traditional South Indian Geometric Kolam / Mandala Knot -->
+  <g transform="translate(128 84)">
+    <!-- Subtle outer halo ring -->
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#C8963E" stroke-width="1" opacity="0.35" />
+
+    <!-- 8-loop Sikku Kolam Petal Knot -->
+    <g fill="none" stroke="url(#brassGold)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(45)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(90)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(135)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(180)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(225)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(270)" />
+      <path d="M 0 -44 C 14 -44, 18 -24, 0 -12 C -18 -24, -14 -44, 0 -44 Z" transform="rotate(315)" />
+    </g>
+
+    <!-- Interwoven Kolam Square Lattice -->
+    <rect x="-23" y="-23" width="46" height="46" rx="10" fill="none" stroke="#E8C57B" stroke-width="1.8" opacity="0.9" />
+    <rect x="-23" y="-23" width="46" height="46" rx="10" fill="none" stroke="#C8963E" stroke-width="1.8" transform="rotate(45)" opacity="0.9" />
+
+    <!-- Center Mandala Bindu & Pulli Dots -->
+    <circle cx="0" cy="0" r="11" fill="#3B1F12" stroke="url(#brassGold)" stroke-width="2" />
+    <circle cx="0" cy="0" r="4.5" fill="url(#brassSoft)" />
+    <g fill="#E8C57B">
+      <circle cx="0" cy="-31" r="2.1" />
+      <circle cx="22" cy="-22" r="2.1" />
+      <circle cx="31" cy="0" r="2.1" />
+      <circle cx="22" cy="22" r="2.1" />
+      <circle cx="0" cy="31" r="2.1" />
+      <circle cx="-22" cy="22" r="2.1" />
+      <circle cx="-31" cy="0" r="2.1" />
+      <circle cx="-22" cy="-22" r="2.1" />
+    </g>
+  </g>
+
+  <!-- Coffee Bean Divider -->
+  <g transform="translate(0 148)">
+    <line x1="40" y1="0" x2="108" y2="0" stroke="url(#brassGold)" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+    <circle cx="112" cy="0" r="1.8" fill="#E8C57B" />
+    <g transform="translate(128 0) rotate(-22)">
+      <ellipse cx="0" cy="0" rx="8.5" ry="6" fill="url(#brassSoft)" />
+      <path d="M -6.5 0.5 C -2 -2.2, 2 2.2, 6.5 -0.5" fill="none" stroke="#3B1F12" stroke-width="1.7" stroke-linecap="round" />
+    </g>
+    <circle cx="144" cy="0" r="1.8" fill="#E8C57B" />
+    <line x1="148" y1="0" x2="216" y2="0" stroke="url(#brassGold)" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="128" y="180" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="23" letter-spacing="2.1" fill="#FAF3E6">BENNE STORY</text>
+  <text x="128" y="201" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="600" font-size="9.6" letter-spacing="2.3" fill="#E8C57B">IDLI • DOSA • COFFEE</text>
+
+  <!-- Bottom Kolam Flourish -->
+  <g transform="translate(128 219)" fill="#C8963E">
+    <circle cx="-12" cy="0" r="1.6" opacity="0.75" />
+    <path d="M -5 0 L 0 -4 L 5 0 L 0 4 Z" fill="#E8C57B" />
+    <circle cx="12" cy="0" r="1.6" opacity="0.75" />
+  </g>
+</svg>

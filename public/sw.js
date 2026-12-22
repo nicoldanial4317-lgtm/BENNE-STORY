@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE_NAME = `benne-story-${CACHE_VERSION}`;
 
 const SHELL_ASSETS = [
@@ -11,6 +11,7 @@ const SHELL_ASSETS = [
   '/js/menu-data.js',
   '/js/app.js',
   '/js/admin.js',
+  '/images/benne-story-logo.svg',
   '/images/icon-192.svg',
   '/images/icon-512.svg'
 ];

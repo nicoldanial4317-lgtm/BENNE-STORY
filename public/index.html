@@ -8,7 +8,8 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>BENNE STORY — Idli. Dosa. Coffee. | Table Ordering</title>
   <link rel="manifest" href="/manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="/images/icon-192.svg" />
+  <link rel="icon" type="image/svg+xml" href="/images/benne-story-logo.svg" />
+  <link rel="apple-touch-icon" href="/images/benne-story-logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -19,7 +20,7 @@
     <div class="brand-top-row">
       <div class="brand-identity">
         <div class="brand-crest">
-          <img src="/images/icon-192.svg" alt="Benne Story Crest" />
+          <img src="/images/benne-story-logo.svg" alt="BENNE STORY Logo" />
         </div>
         <div>
           <h1 class="brand-title">BENNE STORY</h1>
@@ -120,9 +121,15 @@
         <button id="closeTableModal" class="sheet-close" type="button" aria-label="Close">✕</button>
       </div>
       <div class="sheet-body">
-        <p style="margin-top:0; font-size:0.84rem; color:var(--text-muted);">
-          Choose your dining table number or Takeaway so our kitchen serves your hot dosa right to you.
-        </p>
+        <div class="table-modal-hero">
+          <img src="/images/benne-story-logo.svg" alt="BENNE STORY Emblem" class="table-modal-logo" />
+          <div class="table-modal-copy">
+            <div class="table-modal-kicker">Authentic South Indian Cafe</div>
+            <p class="table-modal-desc">
+              Choose your dining table number or Takeaway so our kitchen serves your hot dosa right to you.
+            </p>
+          </div>
+        </div>
         <div id="tableGrid" class="table-grid"></div>
       </div>
     </div>
