@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" aria-hidden="true">
+  <defs>
+    <linearGradient id="stoneWash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7D8BE" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#D4BD9A" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="terracottaWash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C97D63" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#A85E47" stop-opacity="0.46" />
+    </linearGradient>
+    <linearGradient id="goldWash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DFB86C" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#B98734" stop-opacity="0.56" />
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8CA872" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#5B7B47" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="leafDeep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6A8955" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#3E5C2E" stop-opacity="0.58" />
+    </linearGradient>
+    <radialGradient id="warmHalo" cx="35%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#E6C994" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#F7EFE1" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softWatercolor" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Soft ambient watercolor wash -->
+  <ellipse cx="150" cy="360" rx="220" ry="280" fill="url(#warmHalo)" />
+
+  <!-- Distant Palm Silhouettes -->
+  <g opacity="0.34" fill="#6F895B" stroke="#5A7248" stroke-width="1.4" stroke-linecap="round">
+    <path d="M 52 540 Q 62 420 82 328" fill="none" stroke-width="3.2" />
+    <path d="M 82 328 Q 48 312 24 334 Q 54 328 82 328 Z" />
+    <path d="M 82 328 Q 64 294 42 284 Q 70 302 82 328 Z" />
+    <path d="M 82 328 Q 108 294 134 304 Q 106 314 82 328 Z" />
+    <path d="M 82 328 Q 116 322 138 346 Q 108 334 82 328 Z" />
+    <path d="M 28 540 Q 34 452 44 378" fill="none" stroke-width="2.5" />
+    <path d="M 44 378 Q 16 364 0 380 Q 24 376 44 378 Z" />
+    <path d="M 44 378 Q 68 354 92 368 Q 66 372 44 378 Z" />
+  </g>
+
+  <!-- South Indian Dravidian Temple Gopuram -->
+  <g transform="translate(88 128)" filter="url(#softWatercolor)">
+    <!-- Top Kalasams (Finials) -->
+    <g fill="url(#goldWash)" stroke="#8B6332" stroke-width="0.9" stroke-opacity="0.55">
+      <path d="M 78 18 L 81 8 L 84 18 Z" />
+      <circle cx="81" cy="20" r="3" />
+      <path d="M 96 15 L 99 4 L 102 15 Z" />
+      <circle cx="99" cy="17" r="3.2" />
+      <path d="M 114 15 L 117 4 L 120 15 Z" />
+      <circle cx="117" cy="17" r="3.2" />
+      <path d="M 132 18 L 135 8 L 138 18 Z" />
+      <circle cx="135" cy="20" r="3" />
+    </g>
+
+    <!-- Sala Shikhara (Barrel-Vaulted Crown Roof) -->
+    <path d="M 62 56 Q 66 24 108 22 Q 150 24 154 56 Z" fill="url(#terracottaWash)" stroke="#8B5A42" stroke-width="1.2" stroke-opacity="0.55" />
+    <path d="M 56 56 L 160 56 L 156 64 L 60 64 Z" fill="url(#goldWash)" stroke="#8B6332" stroke-width="1" stroke-opacity="0.5" />
+    <!-- Kudu Horseshoe Arch -->
+    <path d="M 96 54 Q 108 32 120 54 Z" fill="#F7EFE1" fill-opacity="0.7" stroke="#A66D3B" stroke-width="1.2" stroke-opacity="0.6" />
+
+    <!-- Tier 4 (Top Storey) -->
+    <rect x="64" y="64" width="88" height="34" rx="2" fill="url(#stoneWash)" stroke="#9C7B56" stroke-width="1" stroke-opacity="0.55" />
+    <g fill="url(#terracottaWash)" opacity="0.75">
+      <rect x="72" y="70" width="12" height="22" rx="5" />
+      <rect x="92" y="68" width="14" height="24" rx="6" />
+      <rect x="112" y="68" width="14" height="24" rx="6" />
+      <rect x="132" y="70" width="12" height="22" rx="5" />
+    </g>
+    <rect x="54" y="98" width="108" height="9" rx="2" fill="url(#goldWash)" stroke="#8B6332" stroke-width="0.9" stroke-opacity="0.5" />
+
+    <!-- Tier 3 -->
+    <rect x="52" y="107" width="112" height="44" rx="2" fill="url(#stoneWash)" stroke="#9C7B56" stroke-width="1" stroke-opacity="0.55" />
+    <g fill="url(#terracottaWash)" opacity="0.72">
+      <rect x="60" y="114" width="13" height="30" rx="6" />
+      <rect x="80" y="113" width="15" height="31" rx="6" />
+      <rect x="101" y="112" width="14" height="32" rx="6" />
+      <rect x="121" y="113" width="15" height="31" rx="6" />
+      <rect x="143" y="114" width="13" height="30" rx="6" />
+    </g>
+    <rect x="40" y="151" width="136" height="10" rx="2" fill="url(#goldWash)" stroke="#8B6332" stroke-width="0.9" stroke-opacity="0.5" />
+
+    <!-- Tier 2 -->
+    <rect x="38" y="161" width="140" height="54" rx="2" fill="url(#stoneWash)" stroke="#9C7B56" stroke-width="1" stroke-opacity="0.55" />
+    <g fill="url(#terracottaWash)" opacity="0.7">
+      <rect x="47" y="170" width="14" height="36" rx="6" />
+      <rect x="68" y="169" width="16" height="37" rx="6" />
+      <rect x="91" y="167" width="16" height="39" rx="7" />
+      <rect x="113" y="167" width="16" height="39" rx="7" />
+      <rect x="134" y="169" width="16" height="37" rx="6" />
+      <rect x="157" y="170" width="14" height="36" rx="6" />
+    </g>
+    <rect x="24" y="215" width="168" height="12" rx="2" fill="url(#goldWash)" stroke="#8B6332" stroke-width="1" stroke-opacity="0.52" />
+
+    <!-- Tier 1 -->
+    <rect x="22" y="227" width="172" height="64" rx="2" fill="url(#stoneWash)" stroke="#9C7B56" stroke-width="1.1" stroke-opacity="0.55" />
+    <g fill="url(#terracottaWash)" opacity="0.68">
+      <rect x="32" y="238" width="16" height="44" rx="7" />
+      <rect x="56" y="236" width="18" height="46" rx="7" />
+      <rect x="82" y="234" width="18" height="48" rx="8" />
+      <rect x="116" y="234" width="18" height="48" rx="8" />
+      <rect x="142" y="236" width="18" height="46" rx="7" />
+      <rect x="168" y="238" width="16" height="44" rx="7" />
+    </g>
+    <!-- Central Gateway Arch -->
+    <rect x="94" y="248" width="28" height="43" rx="14" fill="#6F4A33" fill-opacity="0.48" />
+    <rect x="8" y="291" width="200" height="14" rx="2" fill="url(#goldWash)" stroke="#8B6332" stroke-width="1" stroke-opacity="0.5" />
+
+    <!-- Base Mandapam & Pillared Portico -->
+    <rect x="10" y="305" width="196" height="118" fill="url(#stoneWash)" stroke="#9C7B56" stroke-width="1.1" stroke-opacity="0.52" />
+    <g fill="#B9966E" fill-opacity="0.5">
+      <rect x="24" y="314" width="14" height="96" />
+      <rect x="54" y="314" width="14" height="96" />
+      <rect x="148" y="314" width="14" height="96" />
+      <rect x="178" y="314" width="14" height="96" />
+    </g>
+    <path d="M 80 423 L 80 344 Q 108 324 136 344 L 136 423 Z" fill="#5D3A24" fill-opacity="0.42" />
+    <rect x="-4" y="423" width="224" height="18" rx="3" fill="url(#stoneWash)" stroke="#8B6332" stroke-width="1" stroke-opacity="0.45" />
+  </g>
+
+  <!-- Upper-Left Hanging Botanical Leafy Branches -->
+  <g transform="translate(-8 -6)" opacity="0.82">
+    <path d="M 0 36 Q 82 54 156 18" fill="none" stroke="#5E4A36" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 46 43 Q 84 88 128 112" fill="none" stroke="#5E4A36" stroke-width="2" stroke-linecap="round" />
+    <path d="M 22 40 Q 28 72 48 92" fill="none" stroke="#5E4A36" stroke-width="1.8" stroke-linecap="round" />
+    <g fill="url(#leafDeep)">
+      <ellipse cx="32" cy="24" rx="15" ry="7" transform="rotate(-24 32 24)" />
+      <ellipse cx="64" cy="36" rx="16" ry="7.5" transform="rotate(-18 64 36)" />
+      <ellipse cx="98" cy="34" rx="15" ry="7" transform="rotate(-28 98 34)" />
+      <ellipse cx="132" cy="24" rx="15" ry="6.5" transform="rotate(-20 132 24)" />
+      <ellipse cx="158" cy="14" rx="13" ry="6" transform="rotate(-14 158 14)" />
+    </g>
+    <g fill="url(#leafLight)">
+      <ellipse cx="44" cy="64" rx="14" ry="6.5" transform="rotate(34 44 64)" />
+      <ellipse cx="74" cy="68" rx="15" ry="7" transform="rotate(24 74 68)" />
+      <ellipse cx="96" cy="90" rx="15" ry="6.8" transform="rotate(28 96 90)" />
+      <ellipse cx="122" cy="108" rx="14" ry="6.5" transform="rotate(20 122 108)" />
+      <ellipse cx="26" cy="78" rx="13" ry="6" transform="rotate(52 26 78)" />
+      <ellipse cx="48" cy="96" rx="13" ry="6" transform="rotate(42 48 96)" />
+    </g>
+  </g>
+
+  <!-- Lower-Left Tropical Banana Leaves & Foliage -->
+  <g transform="translate(-10 420)" opacity="0.88">
+    <!-- Large sweeping banana leaf 1 -->
+    <path d="M 10 340 Q 22 200 62 72 Q 112 110 124 205 Q 112 290 22 340 Z" fill="url(#leafLight)" />
+    <path d="M 16 336 Q 42 205 62 72" fill="none" stroke="#476636" stroke-width="2" stroke-opacity="0.6" />
+    <!-- Large sweeping banana leaf 2 (tilted right) -->
+    <path d="M 18 345 Q 72 225 162 128 Q 186 192 142 276 Q 92 325 24 345 Z" fill="url(#leafDeep)" />
+    <path d="M 22 342 Q 94 236 162 128" fill="none" stroke="#365127" stroke-width="2" stroke-opacity="0.62" />
+    <!-- Broad low leaf 3 -->
+    <path d="M -8 348 Q 76 286 196 254 Q 204 306 138 346 Z" fill="url(#leafLight)" />
+    <path d="M 0 344 Q 98 296 196 254" fill="none" stroke="#476636" stroke-width="1.8" stroke-opacity="0.55" />
+    <!-- Delicate foreground fern/branch -->
+    <path d="M 16 346 Q 56 266 106 202" fill="none" stroke="#4E3B2A" stroke-width="2" />
+    <g fill="#557542" opacity="0.85">
+      <ellipse cx="46" cy="292" rx="13" ry="6" transform="rotate(-32 46 292)" />
+      <ellipse cx="70" cy="262" rx="14" ry="6.2" transform="rotate(-24 70 262)" />
+      <ellipse cx="92" cy="232" rx="13" ry="5.8" transform="rotate(-30 92 232)" />
+      <ellipse cx="108" cy="204" rx="11" ry="5" transform="rotate(-22 108 204)" />
+    </g>
+  </g>
+</svg>

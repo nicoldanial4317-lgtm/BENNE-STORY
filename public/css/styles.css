@@ -719,11 +719,115 @@ button, input, textarea {
   color: var(--gold-light);
 }
 
+/* --- Menu Heritage Background Stage (Gopuram + Kolam + Kathakali) --- */
+.menu-heritage-zone {
+  position: relative;
+  background-color: #F7EFE1;
+  background-image:
+    var(--kolam-pattern),
+    linear-gradient(180deg, #F7EFE1 0%, #F5EBDA 55%, #F2E5CE 100%);
+  background-size: 96px 96px, 100% 100%;
+  background-attachment: fixed, fixed;
+}
+
+.menu-heritage-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: clip;
+}
+
+.menu-heritage-sticky {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.heritage-kolam-layer {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 50% 42%, rgba(255, 252, 247, 0.45) 0%, rgba(247, 239, 225, 0) 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23C8963E' stroke-width='1' stroke-opacity='0.14'%3E%3Ccircle cx='60' cy='60' r='28'/%3E%3Ccircle cx='60' cy='60' r='12'/%3E%3Cpath d='M60 20 C70 36, 70 46, 60 60 C50 46, 50 36, 60 20 Z'/%3E%3Cpath d='M60 100 C70 84, 70 74, 60 60 C50 74, 50 84, 60 100 Z'/%3E%3Cpath d='M20 60 C36 50, 46 50, 60 60 C46 70, 36 70, 20 60 Z'/%3E%3Cpath d='M100 60 C84 50, 74 50, 60 60 C74 70, 84 70, 100 60 Z'/%3E%3Crect x='42' y='42' width='36' height='36' rx='8' transform='rotate(45 60 60)'/%3E%3C/g%3E%3Cg fill='%23C8963E' fill-opacity='0.1'%3E%3Ccircle cx='60' cy='60' r='2.2'/%3E%3Ccircle cx='0' cy='0' r='2'/%3E%3Ccircle cx='120' cy='0' r='2'/%3E%3Ccircle cx='0' cy='120' r='2'/%3E%3Ccircle cx='120' cy='120' r='2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 120px 120px;
+  background-position: center, center top;
+  background-attachment: scroll, fixed;
+}
+
+.heritage-art {
+  position: absolute;
+  bottom: 0;
+  user-select: none;
+  pointer-events: none;
+}
+
+.heritage-art-left {
+  left: -14px;
+  height: min(88vh, 740px);
+  width: auto;
+  max-width: 34vw;
+  object-fit: contain;
+  object-position: left bottom;
+  opacity: 0.78;
+  -webkit-mask-image: linear-gradient(to right, #000 58%, transparent 100%);
+  mask-image: linear-gradient(to right, #000 58%, transparent 100%);
+}
+
+.heritage-art-right {
+  right: -18px;
+  height: min(88vh, 730px);
+  width: auto;
+  max-width: 44vw;
+  object-fit: contain;
+  object-position: right bottom;
+  mix-blend-mode: multiply;
+  opacity: 0.85;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
+}
+
+@media (max-width: 1024px) {
+  .heritage-art-left {
+    opacity: 0.38;
+    max-width: 44vw;
+    height: 68vh;
+  }
+  .heritage-art-right {
+    opacity: 0.42;
+    max-width: 52vw;
+    height: 68vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .menu-heritage-zone,
+  .heritage-kolam-layer {
+    background-attachment: scroll, scroll;
+  }
+  .heritage-art-left {
+    left: -18px;
+    height: 54vh;
+    max-width: 62vw;
+    opacity: 0.22;
+  }
+  .heritage-art-right {
+    right: -28px;
+    height: 54vh;
+    max-width: 74vw;
+    opacity: 0.24;
+  }
+}
+
 /* --- Main Content & Hero Showcase --- */
 .main-container {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 16px 14px 24px;
+  padding: 18px 14px 28px;
+  position: relative;
+  z-index: 2;
 }
 
 .hero-banner {
@@ -1002,15 +1106,14 @@ button, input, textarea {
 }
 
 .dish-card {
-  background: var(--white);
-  border: 1px solid rgba(200, 150, 62, 0.42);
-  border-left: 3.5px solid rgba(46, 90, 39, 0.78);
+  background: #FFFCF7;
+  border: 1px solid #E2D1B3;
   border-radius: var(--radius-md);
   padding: 14px;
   display: flex;
   align-items: center;
   gap: 14px;
-  box-shadow: inset 0 1px 0 rgba(200, 150, 62, 0.16), var(--shadow-card);
+  box-shadow: 0 6px 18px rgba(59, 31, 18, 0.07);
   transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
   cursor: pointer;
   position: relative;
@@ -1018,9 +1121,8 @@ button, input, textarea {
 
 .dish-card:hover {
   transform: translateY(-3px);
-  box-shadow: inset 0 1px 0 rgba(200, 150, 62, 0.28), var(--shadow-float);
+  box-shadow: 0 12px 26px rgba(59, 31, 18, 0.13);
   border-color: var(--gold);
-  border-left-color: var(--leaf);
 }
 
 .dish-card.outside-window {
@@ -1758,6 +1860,8 @@ button, input, textarea {
   color: var(--text-muted);
   font-size: 0.78rem;
   border-top: 1px solid var(--border-gold);
+  position: relative;
+  z-index: 2;
 }
 
 .footer-motto-pill {
