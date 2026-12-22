@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3B1F12" />
+  <title>BENNE STORY — Kitchen Admin Dashboard</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/images/icon-192.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <!-- PIN Lock Screen -->
+  <div id="pinOverlay" class="pin-overlay" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+    <div class="pin-card">
+      <h1 id="pinTitle" class="pin-brand">BENNE STORY</h1>
+      <p class="pin-sub">Kitchen &amp; Manager Access — Enter 4-Digit PIN</p>
+      <div id="pinDots" class="pin-dots">
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+        <span class="pin-dot"></span>
+      </div>
+      <div id="pinError" class="pin-error"></div>
+      <div class="pin-keypad">
+        <button class="pin-key" data-digit="1" type="button">1</button>
+        <button class="pin-key" data-digit="2" type="button">2</button>
+        <button class="pin-key" data-digit="3" type="button">3</button>
+        <button class="pin-key" data-digit="4" type="button">4</button>
+        <button class="pin-key" data-digit="5" type="button">5</button>
+        <button class="pin-key" data-digit="6" type="button">6</button>
+        <button class="pin-key" data-digit="7" type="button">7</button>
+        <button class="pin-key" data-digit="8" type="button">8</button>
+        <button class="pin-key" data-digit="9" type="button">9</button>
+        <button class="pin-key action" id="pinClearBtn" type="button">Clear</button>
+        <button class="pin-key" data-digit="0" type="button">0</button>
+        <button class="pin-key action" id="pinUnlockBtn" type="button">Unlock</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <div>
+        <h1 class="admin-brand-title">BENNE STORY • KITCHEN DISPLAY</h1>
+        <p class="admin-brand-sub" id="connectionStatus">Live Kitchen Sync Active</p>
+      </div>
+      <div class="admin-top-actions">
+        <button id="soundToggleBtn" class="admin-btn solid" type="button">🔔 Chime: ON</button>
+        <button id="testSoundBtn" class="admin-btn" type="button">Test Chime</button>
+        <a href="/?table=1" class="admin-btn" target="_blank" rel="noopener">View Menu ↗</a>
+        <button id="lockScreenBtn" class="admin-btn" type="button">🔒 Lock</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Today's Revenue</div>
+        <div class="stat-value" id="statRevenue">₹0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Today's Orders</div>
+        <div class="stat-value" id="statOrders">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Active Kitchen Queue</div>
+        <div class="stat-value" id="statActive">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Top Dish Today</div>
+        <div class="stat-value" id="statTopDish" style="font-size:1.15rem;">—</div>
+      </div>
+    </section>
+
+    <div class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-tab="ordersTab" type="button">Live Order Queue</button>
+      <button class="nav-tab" data-tab="analyticsTab" type="button">Sales Analytics</button>
+      <button class="nav-tab" data-tab="qrTab" type="button">Table QR Generator (1–15)</button>
+    </div>
+
+    <!-- Orders Panel -->
+    <section id="ordersTab" class="tab-panel">
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill active" data-filter="active" type="button">Active Kitchen</button>
+          <button class="filter-pill" data-filter="all" type="button">All Orders</button>
+          <button class="filter-pill" data-filter="Served" type="button">Served</button>
+          <button class="filter-pill" data-filter="Cancelled" type="button">Cancelled</button>
+        </div>
+        <button id="refreshOrdersBtn" class="filter-pill" type="button">↻ Refresh Now</button>
+      </div>
+      <div id="ordersGrid" class="orders-grid"></div>
+    </section>
+
+    <!-- Analytics Panel -->
+    <section id="analyticsTab" class="tab-panel hidden">
+      <div class="analytics-card">
+        <h2 style="margin-top:0; font-family:'Playfair Display', serif;">Top Selling Items Today</h2>
+        <div id="topItemsChart"></div>
+      </div>
+    </section>
+
+    <!-- QR Generator Panel -->
+    <section id="qrTab" class="tab-panel hidden">
+      <div class="qr-toolbar">
+        <label for="qrBaseUrlInput" style="font-weight:600; font-size:0.84rem;">Base Ordering URL:</label>
+        <input id="qrBaseUrlInput" class="qr-url-input" type="url" />
+        <button id="regenerateQrBtn" class="admin-btn solid" type="button">Update QRs</button>
+        <button id="printQrBtn" class="admin-btn" style="color:var(--espresso); background:var(--ivory);" type="button">🖨 Print All Table Cards</button>
+      </div>
+      <div id="qrGrid" class="qr-grid"></div>
+    </section>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

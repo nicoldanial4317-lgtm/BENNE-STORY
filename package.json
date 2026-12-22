@@ -1,0 +1,24 @@
+{
+  "name": "benne-story-qr-ordering",
+  "version": "1.0.0",
+  "description": "BENNE STORY - Mobile-first QR Table Ordering PWA & Kitchen Admin Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "restaurant",
+    "qr-ordering",
+    "pwa",
+    "south-indian",
+    "express",
+    "benne-story"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}

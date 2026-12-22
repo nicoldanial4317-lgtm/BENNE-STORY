@@ -1,0 +1,24 @@
+{
+  "name": "BENNE STORY — Authentic South Indian Cafe",
+  "short_name": "BENNE STORY",
+  "description": "Idli. Dosa. Coffee. — A Celebration of Authentic South Indian Flavors. Scan & order straight from your table.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF3E6",
+  "theme_color": "#3B1F12",
+  "icons": [
+    {
+      "src": "/images/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

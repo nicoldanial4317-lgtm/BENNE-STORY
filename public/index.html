@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3B1F12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>BENNE STORY — Idli. Dosa. Coffee. | Table Ordering</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/images/icon-192.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="brand-header">
+    <div class="brand-top-row">
+      <div class="brand-identity">
+        <div class="brand-crest">
+          <img src="/images/icon-192.svg" alt="Benne Story Crest" />
+        </div>
+        <div>
+          <h1 class="brand-title">BENNE STORY</h1>
+          <p class="brand-tagline">Idli. Dosa. Coffee. — A Celebration of Authentic South Indian Flavors</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="trackOrderBtn" class="track-pill hidden" type="button">
+          <span class="pulse-dot"></span>
+          <span id="trackBtnLabel">Live Order</span>
+        </button>
+        <button id="tableBadgeBtn" class="table-pill" type="button" aria-label="Select Table">
+          <span>🪑</span>
+          <span id="tableBadgeText">Select Table</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-controls" aria-label="Menu Search and Categories">
+    <div class="sticky-inner">
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input id="searchInput" class="search-input" type="search" placeholder="Search Benne Dosa, Thatte Idli, Filter Coffee..." autocomplete="off" />
+          <button id="searchClearBtn" class="search-clear" type="button" aria-label="Clear search">✕</button>
+        </div>
+        <span class="veg-badge" title="100% Pure Vegetarian">
+          <span class="veg-dot"></span>
+          Pure Veg
+        </span>
+      </div>
+      <div id="categoryTabs" class="category-tabs" role="tablist"></div>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <section class="hero-banner" aria-label="Benne Story Welcome">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">✨ Fresh Off The Cast-Iron Tawa</span>
+        <h2 class="hero-heading">Handcrafted Benne &amp; Ghee Dosas, Cloud-Soft Idlis &amp; Brass Filter Kaapi</h2>
+        <p class="hero-sub">Tap any dish to customize spice level, extra pure ghee, white benne, or podi. Your order goes straight to our kitchen.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="steam-container">
+          <span class="steam-wisp"></span>
+          <span class="steam-wisp"></span>
+          <span class="steam-wisp"></span>
+        </div>
+        <img src="/images/benne-dosa.jpg" alt="" onerror="this.style.display='none'" />
+      </div>
+    </section>
+
+    <section id="liveTrackerCard" class="live-tracker-card hidden" aria-live="polite">
+      <div class="tracker-head">
+        <div>
+          <h3 class="tracker-title">Order <span id="trackerOrderId"></span> • <span id="trackerTable"></span></h3>
+          <div class="tracker-meta" id="trackerMeta">Placed just now</div>
+        </div>
+        <button id="trackerRefreshBtn" type="button" class="quick-chip">↻ Refresh</button>
+      </div>
+      <div id="trackerSteps" class="tracker-steps"></div>
+    </section>
+
+    <div id="menuContainer"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>BENNE STORY</strong> • Authentic South Indian Kitchen • All prices in INR (₹), 5% GST applicable.</p>
+    <p><a href="/admin">Kitchen Admin Dashboard →</a></p>
+  </footer>
+
+  <!-- Floating Cart Bar -->
+  <div id="floatingCartBar" class="floating-cart-bar hidden" role="button" tabindex="0" aria-label="Open Cart Drawer">
+    <div class="cart-bar-left">
+      <div id="cartBarCount" class="cart-count-badge">0</div>
+      <div>
+        <div class="cart-bar-title" id="cartBarTotal">₹0</div>
+        <div class="cart-bar-sub" id="cartBarTable">Tap to review &amp; place order</div>
+      </div>
+    </div>
+    <div class="cart-bar-cta">
+      <span>View Cart</span>
+      <span>→</span>
+    </div>
+  </div>
+
+  <!-- Table Selector Modal -->
+  <div id="tableModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="tableModalTitle">
+    <div class="sheet-modal">
+      <div class="sheet-header">
+        <h3 id="tableModalTitle" class="sheet-title">Welcome to BENNE STORY — Select Your Table</h3>
+        <button id="closeTableModal" class="sheet-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="sheet-body">
+        <p style="margin-top:0; font-size:0.84rem; color:var(--text-muted);">
+          Choose your dining table number or Takeaway so our kitchen serves your hot dosa right to you.
+        </p>
+        <div id="tableGrid" class="table-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Item Customization Modal -->
+  <div id="customModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="customModalTitle">
+    <div class="sheet-modal">
+      <div class="sheet-header">
+        <h3 id="customModalTitle" class="sheet-title">Customize Dish</h3>
+        <button id="closeCustomModal" class="sheet-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="sheet-body">
+        <div class="custom-hero">
+          <img id="customItemImg" src="" alt="" />
+          <div>
+            <div id="customItemName" style="font-family:var(--font-display); font-weight:700; font-size:1.08rem;"></div>
+            <div id="customItemDesc" style="font-size:0.78rem; color:var(--text-muted); margin:3px 0;"></div>
+            <div id="customItemBasePrice" style="font-weight:700; color:var(--leaf);"></div>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <span class="option-label">Spice Level</span>
+          <div id="spicePills" class="spice-pills"></div>
+        </div>
+
+        <div class="option-group">
+          <span class="option-label">Royal Add-ons</span>
+          <div id="addonList" class="addon-list"></div>
+        </div>
+
+        <div class="option-group">
+          <label class="option-label" for="customNotesInput">Special Kitchen Instructions</label>
+          <div id="quickNotesChips" class="quick-chips"></div>
+          <input id="customNotesInput" class="notes-input" type="text" maxlength="140" placeholder="e.g., Crispy, Less oil, No onion..." />
+        </div>
+      </div>
+      <div class="sheet-footer">
+        <button id="confirmAddBtn" class="primary-btn" type="button">
+          Add to Order • <span id="customLiveTotal">₹0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Bottom Sheet Drawer -->
+  <div id="cartModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+    <div class="sheet-modal">
+      <div class="sheet-header">
+        <h3 id="cartModalTitle" class="sheet-title">Your Order • <span id="cartSheetTable"></span></h3>
+        <button id="closeCartModal" class="sheet-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="sheet-body">
+        <div id="cartItemsContainer"></div>
+
+        <div class="bill-box" id="cartBillBox">
+          <div class="bill-row">
+            <span>Item Subtotal</span>
+            <span id="billSubtotal">₹0</span>
+          </div>
+          <div class="bill-row">
+            <span>GST (<span id="billGstRate">5</span>%)</span>
+            <span id="billGst">₹0</span>
+          </div>
+          <div class="bill-row total">
+            <span>Grand Total</span>
+            <span id="billTotal">₹0</span>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <span class="option-label">Guest Details (Optional)</span>
+          <div class="customer-fields">
+            <input id="customerNameInput" class="field-input" type="text" maxlength="60" placeholder="Your Name" />
+            <input id="customerPhoneInput" class="field-input" type="tel" maxlength="15" placeholder="Phone Number" />
+          </div>
+        </div>
+      </div>
+      <div class="sheet-footer">
+        <button id="placeOrderBtn" class="primary-btn green" type="button">
+          Place Kitchen Order • <span id="placeOrderTotal">₹0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/menu-data.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
