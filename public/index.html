@@ -16,29 +16,109 @@
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
+  <!-- Luxury Ivory Cafe Navbar -->
   <header class="brand-header">
     <div class="brand-top-row">
-      <div class="brand-identity">
-        <div class="brand-crest">
-          <img src="/images/benne-story-logo.svg" alt="BENNE STORY Logo" />
+      <a href="#top" class="brand-identity" aria-label="BENNE STORY Home">
+        <div class="brand-logo-wrap">
+          <img src="/images/benne-story-official-logo.jpg" alt="BENNE STORY — Idli. Dosa. Coffee." class="official-logo-img" />
         </div>
-        <div>
-          <h1 class="brand-title">BENNE STORY</h1>
-          <p class="brand-tagline">Idli. Dosa. Coffee. — A Celebration of Authentic South Indian Flavors</p>
-        </div>
-      </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Page sections">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#signatureSpecials" class="nav-link">Specials</a>
+        <a href="#menuAnchor" class="nav-link">The Menu</a>
+        <a href="#ourStoryFooter" class="nav-link">Our Story</a>
+        <a href="/admin" class="nav-link">Kitchen</a>
+      </nav>
+
       <div class="header-actions">
         <button id="trackOrderBtn" class="track-pill hidden" type="button">
           <span class="pulse-dot"></span>
           <span id="trackBtnLabel">Live Order</span>
         </button>
         <button id="tableBadgeBtn" class="table-pill" type="button" aria-label="Select Table">
-          <span>🪑</span>
+          <span class="table-pill-icon" aria-hidden="true">🪑</span>
           <span id="tableBadgeText">Select Table</span>
+        </button>
+        <button id="headerOrderBtn" class="order-cta-btn" type="button">
+          <span>Order</span>
+          <span id="headerCartCount"></span>
         </button>
       </div>
     </div>
   </header>
+
+  <!-- Luxury Editorial Hero Section -->
+  <section id="top" class="luxury-hero" aria-label="BENNE STORY Heritage">
+    <div class="hero-bg-media" aria-hidden="true">
+      <img src="/images/hero-spread.jpg" alt="" class="hero-spread-img" onerror="this.src='/images/benne-dosa.jpg'" />
+      <div class="hero-fade-overlay"></div>
+    </div>
+
+    <div class="luxury-hero-inner">
+      <div class="hero-editorial-copy">
+        <h1 class="hero-serif-headline">
+          Authentic South Indian<br />
+          Heritage, Served Warm.
+        </h1>
+        <div class="hero-brand-lockup">BENNE STORY</div>
+        <p class="hero-subtitle">Traditional Idli, Crispy Benne Dosa &amp; Filter Coffee</p>
+        <p class="hero-body-copy">
+          Step into the aroma of freshly ground filter coffee, soft-as-cloud steamed idlis, and golden benne dosas roasted to perfection with pure butter. Made the traditional way.
+        </p>
+        <div class="hero-cta-row">
+          <button id="exploreMenuBtn" class="hero-btn-primary" type="button">Explore Our Menu</button>
+          <button id="findLocationBtn" class="hero-btn-secondary" type="button">Find a Location</button>
+        </div>
+        <p class="hero-social-proof">
+          <span class="heart-icon" aria-hidden="true">♡</span>
+          Loved by 50,000+ Dosa &amp; Coffee Lovers
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Overlapping Signature Specials Strip -->
+  <section id="signatureSpecials" class="signature-strip-wrap" aria-label="Our Signature Specials">
+    <div class="signature-strip-card">
+      <h2 class="signature-strip-title">Our Signature Specials</h2>
+      <div class="signature-specials-grid">
+        <button class="special-card" data-item-id="benne-masala-dosa" type="button">
+          <img src="/images/benne-dosa.jpg" alt="Classic Benne Masala Dosa" class="special-card-thumb" />
+          <div class="special-card-body">
+            <h3 class="special-card-title">Classic Benne Masala Dosa</h3>
+            <p class="special-card-desc">Crisp golden crust, melting butter, and spiced potato masala.</p>
+          </div>
+        </button>
+
+        <button class="special-card" data-item-id="ghee-podi-thatte-idli" type="button">
+          <img src="/images/idli.jpg" alt="Melt-in-mouth Steamed Idlis" class="special-card-thumb" />
+          <div class="special-card-body">
+            <h3 class="special-card-title">Melt-in-mouth Steamed Idlis</h3>
+            <p class="special-card-desc">With podi ghee, fresh coconut chutney, and hot tiffin sambar.</p>
+          </div>
+        </button>
+
+        <button class="special-card" data-item-id="filter-coffee" type="button">
+          <img src="/images/filter-coffee.jpg" alt="Authentic Filter Coffee" class="special-card-thumb" />
+          <div class="special-card-body">
+            <h3 class="special-card-title">Authentic Filter Coffee</h3>
+            <p class="special-card-desc">Traditional brass davara tumbler with frothy degree filter kaapi.</p>
+          </div>
+        </button>
+      </div>
+
+      <div class="signature-motto-badge">
+        <span class="motto-ornament" aria-hidden="true">❖</span>
+        <span>Pure Butter. Traditional Taste. No Shortcuts.</span>
+        <span class="motto-ornament" aria-hidden="true">❖</span>
+      </div>
+    </div>
+  </section>
+
+  <div id="menuAnchor"></div>
 
   <nav class="sticky-controls" aria-label="Menu Search and Categories">
     <div class="sticky-inner">
@@ -63,22 +143,6 @@
   </nav>
 
   <main class="main-container">
-    <section class="hero-banner" aria-label="Benne Story Welcome">
-      <div class="hero-copy">
-        <span class="hero-eyebrow">✨ Fresh Off The Cast-Iron Tawa</span>
-        <h2 class="hero-heading">Handcrafted Benne &amp; Ghee Dosas, Cloud-Soft Idlis &amp; Brass Filter Kaapi</h2>
-        <p class="hero-sub">Tap any dish to customize spice level, extra pure ghee, white benne, or podi. Your order goes straight to our kitchen.</p>
-      </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="steam-container">
-          <span class="steam-wisp"></span>
-          <span class="steam-wisp"></span>
-          <span class="steam-wisp"></span>
-        </div>
-        <img src="/images/benne-dosa.jpg" alt="" onerror="this.style.display='none'" />
-      </div>
-    </section>
-
     <section id="liveTrackerCard" class="live-tracker-card hidden" aria-live="polite">
       <div class="tracker-head">
         <div>
@@ -93,7 +157,8 @@
     <div id="menuContainer"></div>
   </main>
 
-  <footer class="site-footer">
+  <footer id="ourStoryFooter" class="site-footer">
+    <div class="footer-motto-pill">Pure Butter. Traditional Taste. No Shortcuts.</div>
     <p><strong>BENNE STORY</strong> • Authentic South Indian Kitchen • All prices in INR (₹), 5% GST applicable.</p>
     <p><a href="/admin">Kitchen Admin Dashboard →</a></p>
   </footer>
@@ -110,6 +175,48 @@
     <div class="cart-bar-cta">
       <span>View Cart</span>
       <span>→</span>
+    </div>
+  </div>
+
+  <!-- Cafe Location & Hours Modal -->
+  <div id="locationModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="locationModalTitle">
+    <div class="sheet-modal">
+      <div class="sheet-header">
+        <h3 id="locationModalTitle" class="sheet-title">Visit BENNE STORY</h3>
+        <button id="closeLocationModal" class="sheet-close" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="sheet-body">
+        <div class="table-modal-hero">
+          <img src="/images/benne-story-logo.svg" alt="BENNE STORY Emblem" class="table-modal-logo" />
+          <div class="table-modal-copy">
+            <div class="table-modal-kicker">Authentic South Indian Cafe</div>
+            <p class="table-modal-desc">
+              Fresh cast-iron Benne Dosas, Thatte Idlis &amp; Brass Filter Kaapi served warm all day.
+            </p>
+          </div>
+        </div>
+        <div class="bill-box" style="margin-top:0;">
+          <div class="bill-row">
+            <span>Cafe Hours</span>
+            <strong style="color:var(--espresso);">7:30 AM – 10:30 PM</strong>
+          </div>
+          <div class="bill-row">
+            <span>Upma Window</span>
+            <strong style="color:var(--espresso);">8:00 AM – 12:00 PM</strong>
+          </div>
+          <div class="bill-row">
+            <span>Heritage Rice Specials</span>
+            <strong style="color:var(--espresso);">10:00 AM – 10:00 PM</strong>
+          </div>
+          <div class="bill-row total">
+            <span>Dine-In &amp; Takeaway</span>
+            <span>Tables 1–15 + Self-Pickup</span>
+          </div>
+        </div>
+      </div>
+      <div class="sheet-footer">
+        <button id="locationSelectTableBtn" class="primary-btn" type="button">Select Your Table to Order</button>
+      </div>
     </div>
   </div>
 

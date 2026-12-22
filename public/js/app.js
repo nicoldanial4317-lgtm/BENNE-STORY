@@ -18,6 +18,13 @@
   const el = {
     tableBadgeBtn: document.getElementById('tableBadgeBtn'),
     tableBadgeText: document.getElementById('tableBadgeText'),
+    headerOrderBtn: document.getElementById('headerOrderBtn'),
+    headerCartCount: document.getElementById('headerCartCount'),
+    exploreMenuBtn: document.getElementById('exploreMenuBtn'),
+    findLocationBtn: document.getElementById('findLocationBtn'),
+    locationModal: document.getElementById('locationModal'),
+    closeLocationModal: document.getElementById('closeLocationModal'),
+    locationSelectTableBtn: document.getElementById('locationSelectTableBtn'),
     trackOrderBtn: document.getElementById('trackOrderBtn'),
     trackBtnLabel: document.getElementById('trackBtnLabel'),
     searchInput: document.getElementById('searchInput'),
@@ -454,6 +461,9 @@
 
   function updateCartBar() {
     const { total, count } = computeTotals();
+    if (el.headerCartCount) {
+      el.headerCartCount.textContent = count > 0 ? `(${count})` : '';
+    }
     if (count === 0) {
       el.floatingCartBar.classList.add('hidden');
       return;
@@ -678,6 +688,33 @@
     el.tableBadgeBtn.addEventListener('click', openTableModal);
     el.closeTableModal.addEventListener('click', () => closeModal(el.tableModal));
     el.tableModal.addEventListener('click', (e) => { if (e.target === el.tableModal) closeModal(el.tableModal); });
+
+    if (el.headerOrderBtn) {
+      el.headerOrderBtn.addEventListener('click', openCartModal);
+    }
+    if (el.exploreMenuBtn) {
+      el.exploreMenuBtn.addEventListener('click', () => {
+        document.getElementById('menuAnchor')?.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+    if (el.findLocationBtn && el.locationModal) {
+      el.findLocationBtn.addEventListener('click', () => el.locationModal.classList.add('open'));
+    }
+    if (el.closeLocationModal && el.locationModal) {
+      el.closeLocationModal.addEventListener('click', () => closeModal(el.locationModal));
+      el.locationModal.addEventListener('click', (e) => {
+        if (e.target === el.locationModal) closeModal(el.locationModal);
+      });
+    }
+    if (el.locationSelectTableBtn && el.locationModal) {
+      el.locationSelectTableBtn.addEventListener('click', () => {
+        closeModal(el.locationModal);
+        openTableModal();
+      });
+    }
+    document.querySelectorAll('.special-card[data-item-id]').forEach((card) => {
+      card.addEventListener('click', () => openCustomModal(card.dataset.itemId));
+    });
 
     el.closeCustomModal.addEventListener('click', () => closeModal(el.customModal));
     el.customModal.addEventListener('click', (e) => { if (e.target === el.customModal) closeModal(el.customModal); });
