@@ -796,80 +796,84 @@ button, input, textarea {
 
 .heritage-art {
   position: absolute;
-  bottom: 0;
   user-select: none;
   pointer-events: none;
+  filter: saturate(1.2) contrast(1.06);
 }
 
 .heritage-art-left {
   left: -14px;
-  bottom: 12vh;
-  height: min(76vh, 620px);
+  top: 7vh;
+  height: min(72vh, 600px);
   width: auto;
   max-width: 32vw;
   object-fit: contain;
-  object-position: left bottom;
-  opacity: 0.72;
+  object-position: left top;
+  opacity: 0.62;
   -webkit-mask-image: linear-gradient(to right, #000 58%, transparent 100%);
   mask-image: linear-gradient(to right, #000 58%, transparent 100%);
 }
 
 .heritage-art-left-lower {
   left: -6px;
-  bottom: -4px;
-  height: min(44vh, 340px);
+  bottom: 10vh;
+  height: min(42vh, 330px);
   width: auto;
   max-width: 28vw;
   object-fit: contain;
   object-position: left bottom;
-  opacity: 0.88;
+  opacity: 0.68;
 }
 
 .heritage-art-right {
   right: -18px;
-  bottom: 14vh;
-  height: min(76vh, 640px);
+  top: 8vh;
+  height: min(74vh, 620px);
   width: auto;
   max-width: 40vw;
   object-fit: contain;
-  object-position: right bottom;
+  object-position: right top;
   mix-blend-mode: multiply;
-  opacity: 0.84;
+  opacity: 0.68;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
   mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
 }
 
 .heritage-art-right-lower {
   right: -6px;
-  bottom: -4px;
-  height: min(42vh, 310px);
+  bottom: 10vh;
+  height: min(40vh, 305px);
   width: auto;
   max-width: 31vw;
   object-fit: contain;
   object-position: right bottom;
-  opacity: 0.9;
+  opacity: 0.7;
 }
 
 @media (max-width: 1024px) {
   .heritage-art-left {
-    opacity: 0.34;
+    top: 10vh;
+    opacity: 0.46;
     max-width: 42vw;
-    height: 60vh;
+    height: 58vh;
   }
   .heritage-art-left-lower {
-    opacity: 0.38;
+    bottom: 11vh;
+    opacity: 0.5;
     max-width: 38vw;
-    height: 36vh;
+    height: 34vh;
   }
   .heritage-art-right {
-    opacity: 0.38;
+    top: 10vh;
+    opacity: 0.5;
     max-width: 48vw;
-    height: 60vh;
+    height: 58vh;
   }
   .heritage-art-right-lower {
-    opacity: 0.4;
+    bottom: 11vh;
+    opacity: 0.52;
     max-width: 42vw;
-    height: 34vh;
+    height: 32vh;
   }
 }
 
@@ -880,31 +884,31 @@ button, input, textarea {
   }
   .heritage-art-left {
     left: -18px;
-    bottom: 12vh;
+    top: 11vh;
     height: 44vh;
     max-width: 58vw;
-    opacity: 0.18;
+    opacity: 0.32;
   }
   .heritage-art-left-lower {
     left: -10px;
-    bottom: 0;
-    height: 28vh;
+    bottom: 13vh;
+    height: 27vh;
     max-width: 48vw;
-    opacity: 0.21;
+    opacity: 0.36;
   }
   .heritage-art-right {
     right: -28px;
-    bottom: 12vh;
+    top: 11vh;
     height: 46vh;
     max-width: 68vw;
-    opacity: 0.2;
+    opacity: 0.34;
   }
   .heritage-art-right-lower {
     right: -12px;
-    bottom: 0;
-    height: 27vh;
+    bottom: 13vh;
+    height: 26vh;
     max-width: 54vw;
-    opacity: 0.22;
+    opacity: 0.38;
   }
 }
 
