@@ -71,6 +71,41 @@ button, input, textarea {
   box-shadow: 0 2px 12px rgba(59, 31, 18, 0.04);
   position: relative;
   z-index: 50;
+  overflow: visible;
+}
+
+.festive-garlands {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 1;
+}
+
+.festive-garland {
+  position: absolute;
+  top: 0;
+  width: clamp(130px, 16vw, 220px);
+  height: auto;
+  opacity: 0.92;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 10px rgba(59, 31, 18, 0.14));
+}
+
+.festive-garland-left {
+  left: 0;
+}
+
+.festive-garland-right {
+  right: 0;
+  transform: scaleX(-1);
+}
+
+@media (max-width: 767px) {
+  .festive-garland {
+    width: 105px;
+    opacity: 0.28;
+  }
 }
 
 .brand-top-row {
@@ -80,6 +115,8 @@ button, input, textarea {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
+  position: relative;
+  z-index: 3;
 }
 
 .brand-identity {
@@ -766,39 +803,73 @@ button, input, textarea {
 
 .heritage-art-left {
   left: -14px;
-  height: min(88vh, 740px);
+  bottom: 12vh;
+  height: min(76vh, 620px);
   width: auto;
-  max-width: 34vw;
+  max-width: 32vw;
   object-fit: contain;
   object-position: left bottom;
-  opacity: 0.78;
+  opacity: 0.72;
   -webkit-mask-image: linear-gradient(to right, #000 58%, transparent 100%);
   mask-image: linear-gradient(to right, #000 58%, transparent 100%);
 }
 
+.heritage-art-left-lower {
+  left: -6px;
+  bottom: -4px;
+  height: min(44vh, 340px);
+  width: auto;
+  max-width: 28vw;
+  object-fit: contain;
+  object-position: left bottom;
+  opacity: 0.88;
+}
+
 .heritage-art-right {
   right: -18px;
-  height: min(88vh, 730px);
+  bottom: 14vh;
+  height: min(76vh, 640px);
   width: auto;
-  max-width: 44vw;
+  max-width: 40vw;
   object-fit: contain;
   object-position: right bottom;
   mix-blend-mode: multiply;
-  opacity: 0.85;
+  opacity: 0.84;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
   mask-image: linear-gradient(to right, transparent 0%, #000 34%, #000 100%);
 }
 
+.heritage-art-right-lower {
+  right: -6px;
+  bottom: -4px;
+  height: min(42vh, 310px);
+  width: auto;
+  max-width: 31vw;
+  object-fit: contain;
+  object-position: right bottom;
+  opacity: 0.9;
+}
+
 @media (max-width: 1024px) {
   .heritage-art-left {
+    opacity: 0.34;
+    max-width: 42vw;
+    height: 60vh;
+  }
+  .heritage-art-left-lower {
     opacity: 0.38;
-    max-width: 44vw;
-    height: 68vh;
+    max-width: 38vw;
+    height: 36vh;
   }
   .heritage-art-right {
-    opacity: 0.42;
-    max-width: 52vw;
-    height: 68vh;
+    opacity: 0.38;
+    max-width: 48vw;
+    height: 60vh;
+  }
+  .heritage-art-right-lower {
+    opacity: 0.4;
+    max-width: 42vw;
+    height: 34vh;
   }
 }
 
@@ -809,15 +880,31 @@ button, input, textarea {
   }
   .heritage-art-left {
     left: -18px;
-    height: 54vh;
-    max-width: 62vw;
-    opacity: 0.22;
+    bottom: 12vh;
+    height: 44vh;
+    max-width: 58vw;
+    opacity: 0.18;
+  }
+  .heritage-art-left-lower {
+    left: -10px;
+    bottom: 0;
+    height: 28vh;
+    max-width: 48vw;
+    opacity: 0.21;
   }
   .heritage-art-right {
     right: -28px;
-    height: 54vh;
-    max-width: 74vw;
-    opacity: 0.24;
+    bottom: 12vh;
+    height: 46vh;
+    max-width: 68vw;
+    opacity: 0.2;
+  }
+  .heritage-art-right-lower {
+    right: -12px;
+    bottom: 0;
+    height: 27vh;
+    max-width: 54vw;
+    opacity: 0.22;
   }
 }
 

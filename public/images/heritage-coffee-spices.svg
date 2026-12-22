@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 360" aria-hidden="true">
+  <defs>
+    <linearGradient id="brassMetal" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#E5BC68" />
+      <stop offset="45%" stop-color="#C8963E" />
+      <stop offset="100%" stop-color="#8A5F1D" />
+    </linearGradient>
+    <linearGradient id="stoneMortar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B9B1A5" />
+      <stop offset="55%" stop-color="#8D8478" />
+      <stop offset="100%" stop-color="#6A6258" />
+    </linearGradient>
+    <linearGradient id="cinnamonBark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A5332" />
+      <stop offset="100%" stop-color="#632E17" />
+    </linearGradient>
+    <radialGradient id="coffeeFroth" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F7E5C8" />
+      <stop offset="65%" stop-color="#D4A36A" />
+      <stop offset="100%" stop-color="#8F5528" />
+    </radialGradient>
+  </defs>
+
+  <!-- Soft warm shadow on parchment -->
+  <ellipse cx="145" cy="316" rx="135" ry="24" fill="#B89B72" opacity="0.16" />
+
+  <!-- Traditional Brass South Indian Coffee Filter (Upper Left) -->
+  <g transform="translate(36 28)">
+    <!-- Handle -->
+    <path d="M 86 58 C 108 58, 108 118, 86 118" fill="none" stroke="#9C6E27" stroke-width="5.5" stroke-linecap="round" />
+    <!-- Lower & Upper Cylinder -->
+    <rect x="26" y="42" width="60" height="106" rx="6" fill="url(#brassMetal)" stroke="#754F17" stroke-width="1.4" />
+    <ellipse cx="56" cy="96" rx="31" ry="5" fill="#9E6E24" opacity="0.55" />
+    <!-- Lid & Knob -->
+    <ellipse cx="56" cy="42" rx="32" ry="7" fill="#E8C57B" stroke="#754F17" stroke-width="1.2" />
+    <path d="M 24 38 Q 56 26 88 38 Z" fill="url(#brassMetal)" stroke="#754F17" stroke-width="1.1" />
+    <circle cx="56" cy="24" r="5" fill="#E5BC68" stroke="#754F17" stroke-width="1" />
+    <!-- Base Ring -->
+    <ellipse cx="56" cy="148" rx="31" ry="6.5" fill="#8A5F1D" />
+  </g>
+
+  <!-- Stone Mortar & Pestle with Spices (Upper Right of Group) -->
+  <g transform="translate(152 66)">
+    <!-- Pestle -->
+    <g transform="rotate(28 66 28)">
+      <rect x="58" y="-12" width="16" height="68" rx="8" fill="url(#stoneMortar)" stroke="#554E45" stroke-width="1.2" />
+    </g>
+    <!-- Mortar Bowl -->
+    <path d="M 14 42 C 14 94, 98 94, 98 42 Z" fill="url(#stoneMortar)" stroke="#554E45" stroke-width="1.4" />
+    <ellipse cx="56" cy="42" rx="42" ry="12" fill="#ACA498" stroke="#554E45" stroke-width="1.2" />
+    <ellipse cx="56" cy="44" rx="34" ry="9" fill="#684A2E" />
+    <!-- Spices / Coriander Seeds inside -->
+    <g fill="#B97B35">
+      <circle cx="42" cy="43" r="3" /><circle cx="50" cy="41" r="3.2" /><circle cx="58" cy="44" r="3" />
+      <circle cx="66" cy="42" r="3.1" /><circle cx="46" cy="46" r="2.8" /><circle cx="55" cy="47" r="3" />
+      <circle cx="63" cy="46" r="2.8" /><circle cx="72" cy="44" r="2.6" /><circle cx="38" cy="45" r="2.5" />
+    </g>
+    <path d="M 30 82 L 82 82 L 86 92 L 26 92 Z" fill="#7D7469" />
+  </g>
+
+  <!-- Small Spice Bowl & Cardamom Pods -->
+  <g transform="translate(106 164)">
+    <path d="M 8 18 C 8 40, 56 40, 56 18 Z" fill="#C9BA9E" stroke="#85745A" stroke-width="1.2" />
+    <ellipse cx="32" cy="18" rx="24" ry="7" fill="#EAE0CE" stroke="#85745A" stroke-width="1" />
+    <ellipse cx="32" cy="18" rx="18" ry="5" fill="#F2EAD9" />
+  </g>
+  <!-- Scattered Cardamom & Star Anise -->
+  <g transform="translate(184 182)" fill="#7A8A56" stroke="#4D5B32" stroke-width="0.9">
+    <ellipse cx="0" cy="0" rx="6" ry="3.5" transform="rotate(-20)" />
+    <ellipse cx="16" cy="8" rx="5.5" ry="3" transform="rotate(24)" />
+    <ellipse cx="28" cy="-4" rx="5" ry="3" transform="rotate(-8)" />
+  </g>
+
+  <!-- Cinnamon Sticks (Lower Left) -->
+  <g transform="translate(22 204)">
+    <g transform="rotate(-12)">
+      <rect x="0" y="0" width="76" height="14" rx="6" fill="url(#cinnamonBark)" stroke="#4C200E" stroke-width="1" />
+      <circle cx="72" cy="7" r="5" fill="#4C200E" opacity="0.65" />
+    </g>
+    <g transform="translate(6 16) rotate(4)">
+      <rect x="0" y="0" width="80" height="14" rx="6" fill="url(#cinnamonBark)" stroke="#4C200E" stroke-width="1" />
+      <circle cx="76" cy="7" r="5" fill="#4C200E" opacity="0.65" />
+    </g>
+  </g>
+
+  <!-- Authentic Brass Davara Filter Coffee Tumbler (Lower Center-Left) -->
+  <g transform="translate(94 196)">
+    <!-- Rising subtle steam -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
+      <path d="M 46 22 Q 40 8 48 -4" />
+      <path d="M 62 20 Q 68 6 60 -8" />
+    </g>
+    <!-- Davara Outer Bowl -->
+    <path d="M 10 82 C 10 124, 102 124, 102 82 Z" fill="url(#brassMetal)" stroke="#754F17" stroke-width="1.4" />
+    <ellipse cx="56" cy="82" rx="46" ry="12" fill="#E5BC68" stroke="#754F17" stroke-width="1.2" />
+    <!-- Tumbler Cup -->
+    <path d="M 22 36 L 90 36 L 82 96 L 30 96 Z" fill="url(#brassMetal)" stroke="#754F17" stroke-width="1.4" />
+    <ellipse cx="56" cy="36" rx="34" ry="9.5" fill="#F2D9A2" stroke="#8A5F1D" stroke-width="1.2" />
+    <ellipse cx="56" cy="37" rx="29" ry="7.5" fill="url(#coffeeFroth)" />
+    <!-- Frothy bubbles -->
+    <g fill="#FFFDF6" opacity="0.72">
+      <circle cx="44" cy="36" r="2.1" /><circle cx="54" cy="34" r="1.6" />
+      <circle cx="66" cy="38" r="2" /><circle cx="58" cy="39" r="1.4" />
+    </g>
+  </g>
+
+  <!-- Roasted Coffee Beans (Bottom) -->
+  <g transform="translate(98 320)" fill="#4D2915" stroke="#2C1509" stroke-width="0.9">
+    <g transform="rotate(-25)"><ellipse cx="0" cy="0" rx="8" ry="5.5" /><path d="M -6 0 Q 0 -2 6 0" fill="none" stroke="#1E0E05" stroke-width="1.2" /></g>
+    <g transform="translate(26 8) rotate(18)"><ellipse cx="0" cy="0" rx="7.5" ry="5" /><path d="M -5 0 Q 0 2 5 0" fill="none" stroke="#1E0E05" stroke-width="1.2" /></g>
+    <g transform="translate(54 -2) rotate(-10)"><ellipse cx="0" cy="0" rx="8" ry="5.5" /><path d="M -6 0 Q 0 -2 6 0" fill="none" stroke="#1E0E05" stroke-width="1.2" /></g>
+    <g transform="translate(82 10) rotate(32)"><ellipse cx="0" cy="0" rx="7.5" ry="5" /><path d="M -5 0 Q 0 2 5 0" fill="none" stroke="#1E0E05" stroke-width="1.2" /></g>
+    <g transform="translate(114 4) rotate(-18)"><ellipse cx="0" cy="0" rx="7.5" ry="5" /><path d="M -5 0 Q 0 -2 5 0" fill="none" stroke="#1E0E05" stroke-width="1.2" /></g>
+  </g>
+</svg>

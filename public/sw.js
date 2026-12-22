@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const CACHE_NAME = `benne-story-${CACHE_VERSION}`;
 
 const SHELL_ASSETS = [
@@ -13,9 +13,12 @@ const SHELL_ASSETS = [
   '/js/admin.js',
   '/images/benne-story-logo.svg',
   '/images/benne-story-official-logo.jpg',
+  '/images/festive-garland.svg',
   '/images/hero-spread.jpg',
   '/images/heritage-gopuram.svg',
+  '/images/heritage-coffee-spices.svg',
   '/images/heritage-kathakali.jpg',
+  '/images/heritage-uruli-feast.svg',
   '/images/icon-192.svg',
   '/images/icon-512.svg'
 ];

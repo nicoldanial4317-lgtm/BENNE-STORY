@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 320" aria-hidden="true">
+  <defs>
+    <linearGradient id="uruliBrass" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#E7BF6C" />
+      <stop offset="50%" stop-color="#C8963E" />
+      <stop offset="100%" stop-color="#875C1B" />
+    </linearGradient>
+    <linearGradient id="mridangamWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A65E37" />
+      <stop offset="55%" stop-color="#783D1F" />
+      <stop offset="100%" stop-color="#4F2410" />
+    </linearGradient>
+    <linearGradient id="bananaLeafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7BA357" />
+      <stop offset="55%" stop-color="#537D36" />
+      <stop offset="100%" stop-color="#365922" />
+    </linearGradient>
+    <linearGradient id="butterBlock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFCE6" />
+      <stop offset="100%" stop-color="#F6DC7D" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft shadow -->
+  <ellipse cx="205" cy="292" rx="175" ry="22" fill="#B89B72" opacity="0.16" />
+
+  <!-- Floating Flower Uruli Brass Bowl (Upper Left of Group) -->
+  <g transform="translate(36 22)">
+    <path d="M 10 38 C 10 88, 128 88, 128 38 Z" fill="url(#uruliBrass)" stroke="#754F17" stroke-width="1.4" />
+    <ellipse cx="69" cy="38" rx="60" ry="18" fill="#E6C174" stroke="#754F17" stroke-width="1.3" />
+    <ellipse cx="69" cy="39" rx="51" ry="13" fill="#D5E3DF" opacity="0.88" />
+    <!-- Floating Lotus & Marigold Petals -->
+    <g transform="translate(69 38)">
+      <!-- Center Pink Lotus -->
+      <ellipse cx="0" cy="0" rx="14" ry="8" fill="#E76F82" />
+      <ellipse cx="-8" cy="-2" rx="9" ry="5" fill="#F295A3" transform="rotate(-18)" />
+      <ellipse cx="8" cy="-2" rx="9" ry="5" fill="#F295A3" transform="rotate(18)" />
+      <circle cx="0" cy="-1" r="4" fill="#FACC15" />
+      <!-- Marigold blossoms -->
+      <circle cx="-30" cy="2" r="7" fill="#F59E0B" />
+      <circle cx="-18" cy="-6" r="5.5" fill="#FBBF24" />
+      <circle cx="28" cy="2" r="7" fill="#F59E0B" />
+      <circle cx="19" cy="-6" r="5.5" fill="#FB923C" />
+      <circle cx="-14" cy="7" r="4.5" fill="#E76F82" />
+      <circle cx="15" cy="7" r="4.5" fill="#FDE047" />
+    </g>
+    <!-- Loose petals beside bowl -->
+    <ellipse cx="14" cy="82" rx="8" ry="4.5" fill="#DF657A" transform="rotate(-15 14 82)" opacity="0.85" />
+  </g>
+
+  <!-- Classical Mridangam Drum (Middle Left) -->
+  <g transform="translate(66 118) rotate(-14)">
+    <!-- Drum Body -->
+    <path d="M 14 14 Q 68 -2 126 16 L 126 70 Q 68 88 14 72 Z" fill="url(#mridangamWood)" stroke="#47200D" stroke-width="1.4" />
+    <!-- Leather Straps (Vaar) -->
+    <g stroke="#E3CAA4" stroke-width="2" opacity="0.88">
+      <line x1="20" y1="14" x2="120" y2="20" />
+      <line x1="20" y1="28" x2="120" y2="33" />
+      <line x1="20" y1="43" x2="120" y2="44" />
+      <line x1="20" y1="57" x2="120" y2="56" />
+      <line x1="20" y1="70" x2="120" y2="68" />
+    </g>
+    <!-- Left Drumhead -->
+    <ellipse cx="14" cy="43" rx="11" ry="29" fill="#EFE0C6" stroke="#6E4424" stroke-width="1.5" />
+    <ellipse cx="14" cy="43" rx="5.5" ry="15" fill="#3B2B23" />
+    <!-- Right Drumhead -->
+    <ellipse cx="126" cy="43" rx="10" ry="27" fill="#EFE0C6" stroke="#6E4424" stroke-width="1.5" />
+    <ellipse cx="126" cy="43" rx="4.5" ry="13" fill="#3B2B23" />
+  </g>
+
+  <!-- Fresh White Butter (Benne) Block on Banana Leaf (Bottom Left) -->
+  <g transform="translate(22 214)">
+    <path d="M 4 56 Q 56 10 156 18 Q 168 48 118 76 Q 52 86 4 56 Z" fill="url(#bananaLeafGrad)" stroke="#2E5A27" stroke-width="1.3" />
+    <path d="M 10 54 Q 76 34 152 22" fill="none" stroke="#9AC274" stroke-width="1.6" opacity="0.7" />
+    <!-- 3D Butter Block -->
+    <polygon points="56,28 106,20 120,34 70,42" fill="#FFFDF2" stroke="#D7C07A" stroke-width="1" />
+    <polygon points="56,28 70,42 70,64 56,50" fill="#F2D779" stroke="#C8A951" stroke-width="1" />
+    <polygon points="70,42 120,34 120,56 70,64" fill="url(#butterBlock)" stroke="#C8A951" stroke-width="1" />
+  </g>
+
+  <!-- Star Anise & Curry Leaves (Bottom Center) -->
+  <g transform="translate(188 274)">
+    <g fill="#7A4423" stroke="#4D2812" stroke-width="0.8">
+      <polygon points="0,-10 3,-3 10,-2 4,3 6,10 0,6 -6,10 -4,3 -10,-2 -3,-3" />
+    </g>
+    <g transform="translate(24 -6)" fill="#4D7833" opacity="0.85">
+      <ellipse cx="0" cy="0" rx="10" ry="4.5" transform="rotate(-24)" />
+      <ellipse cx="14" cy="4" rx="9" ry="4" transform="rotate(14)" />
+    </g>
+  </g>
+
+  <!-- Steamed Soft Idlis on Banana Leaf Plate (Right) -->
+  <g transform="translate(202 184)">
+    <ellipse cx="78" cy="54" rx="74" ry="38" fill="url(#bananaLeafGrad)" stroke="#2E5A27" stroke-width="1.5" />
+    <path d="M 10 54 Q 78 52 146 54" fill="none" stroke="#9AC274" stroke-width="1.6" opacity="0.65" />
+    <!-- 4 Fluffy Idlis -->
+    <g fill="#FAF6EE" stroke="#DFD5C3" stroke-width="1.2">
+      <ellipse cx="52" cy="42" rx="22" ry="15" />
+      <ellipse cx="98" cy="38" rx="22" ry="15" />
+      <ellipse cx="64" cy="64" rx="22" ry="15" />
+      <ellipse cx="106" cy="60" rx="21" ry="14" />
+    </g>
+    <g fill="#EDE3D0" opacity="0.55">
+      <circle cx="48" cy="39" r="1.3" /><circle cx="57" cy="43" r="1.1" />
+      <circle cx="94" cy="36" r="1.2" /><circle cx="102" cy="41" r="1.2" />
+      <circle cx="61" cy="62" r="1.3" /><circle cx="104" cy="58" r="1.2" />
+    </g>
+  </g>
+
+  <!-- Fresh Halved Coconut (Bottom Right) -->
+  <g transform="translate(302 228)">
+    <ellipse cx="38" cy="36" rx="34" ry="30" fill="#6D4329" stroke="#452715" stroke-width="1.5" />
+    <ellipse cx="36" cy="35" rx="28" ry="24" fill="#FDFBF7" stroke="#DCD2C2" stroke-width="1" />
+    <ellipse cx="35" cy="35" rx="19" ry="16" fill="#E9E0D2" />
+  </g>
+</svg>
