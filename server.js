@@ -7,7 +7,7 @@ const MENU = require('./public/js/menu-data');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const ADMIN_PIN = String(process.env.ADMIN_PIN || '1234').trim();
+const ADMIN_PIN = String(process.env.ADMIN_PIN || '9999').trim();
 const GST_PERCENT = Number(process.env.GST_PERCENT || 5);
 
 const DATA_DIR = path.join(__dirname, 'data');

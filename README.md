@@ -16,7 +16,7 @@ A production-ready, mobile-first Web PWA and Android-friendly QR Table Ordering 
   - Bottom-sheet Cart & Checkout drawer with subtotal, 5% GST, optional guest details, and live Order Status Tracker (`Received → Preparing → Ready to Serve → Served`).
 - **PWA Support**: `manifest.json` + Service Worker (`public/sw.js` cache version `v1`) for fast mobile loading and offline app shell support.
 - **Kitchen Admin Dashboard (`/admin`)**:
-  - Numeric PIN lock screen (configured via `ADMIN_PIN` in `.env`, default `1234`).
+  - Numeric PIN lock screen (configured via `ADMIN_PIN` in `.env`, default `9999`).
   - Real-time incoming order queue via SSE + fallback polling with subtle Web Audio chime notification.
   - One-tap workflow buttons: `Start Preparing` → `Mark Ready` → `Mark Served` / `Cancel`.
   - Daily Revenue, Total Orders, Active Kitchen Queue, and Top Selling Items analytics.
@@ -42,7 +42,7 @@ A production-ready, mobile-first Web PWA and Android-friendly QR Table Ordering 
    ```
 4. Open in your browser:
    - **Customer Menu (Table 5):** `http://localhost:3000/?table=5`
-   - **Kitchen Admin Dashboard:** `http://localhost:3000/admin` (Default PIN: `1234`)
+   - **Kitchen Admin Dashboard:** `http://localhost:3000/admin` (Default PIN: `9999`)
 
 ---
 
@@ -67,7 +67,7 @@ git push -u origin main
    - **Build Command:** `npm install`
    - **Start Command:** `npm start`
 4. Add **Environment Variables** in Render's Dashboard:
-   - `ADMIN_PIN`: Your chosen 4-digit kitchen PIN (e.g., `1234` or custom PIN)
+   - `ADMIN_PIN`: Your chosen 4-digit kitchen PIN (e.g., `9999` or custom PIN)
    - `GST_PERCENT`: `5`
 5. Click **Create Web Service**. Render automatically injects `PORT` and serves your live HTTPS URL (e.g. `https://benne-story.onrender.com`).
 6. Open `https://benne-story.onrender.com/admin`, navigate to **Table QR Generator (1–15)**, verify the Base Ordering URL matches your Render domain, and print or download the QR codes for each table!
