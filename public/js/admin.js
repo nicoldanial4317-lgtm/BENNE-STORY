@@ -301,7 +301,11 @@
 
   // --- QR Code Generator (Table 1 to 15 + Takeaway) ---
   function renderQrGrid() {
-    const base = (el.qrBaseUrlInput.value || window.location.origin).replace(/\/+$/, '');
+    let base = (el.qrBaseUrlInput.value || window.location.origin).trim().replace(/\/+$/, '');
+    if (base && !/^https?:\/\//i.test(base)) {
+      base = `https://${base}`;
+      el.qrBaseUrlInput.value = base;
+    }
     const targets = [];
     for (let i = 1; i <= 15; i += 1) {
       targets.push({ label: `Table ${i}`, param: String(i) });

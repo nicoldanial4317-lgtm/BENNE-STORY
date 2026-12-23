@@ -288,20 +288,24 @@ app.get('/api/qr', async (req, res) => {
       return res.status(400).json({ error: 'Missing url parameter' });
     }
     const format = String(req.query.format || 'png').toLowerCase();
+    const qrOptions = {
+      margin: 4,
+      errorCorrectionLevel: 'M',
+      color: { dark: '#000000', light: '#FFFFFF' }
+    };
+
     if (format === 'svg') {
       const svg = await QRCode.toString(url, {
-        type: 'svg',
-        margin: 2,
-        color: { dark: '#3B1F12', light: '#FFFFFF' }
+        ...qrOptions,
+        type: 'svg'
       });
       res.setHeader('Content-Type', 'image/svg+xml');
       return res.send(svg);
     }
 
     const buffer = await QRCode.toBuffer(url, {
-      width: 512,
-      margin: 2,
-      color: { dark: '#3B1F12', light: '#FFFFFF' }
+      ...qrOptions,
+      width: 600
     });
     res.setHeader('Content-Type', 'image/png');
     if (req.query.download === '1') {

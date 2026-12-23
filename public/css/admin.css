@@ -539,10 +539,16 @@ body {
 }
 
 .qr-card img {
-  width: 156px;
-  height: 156px;
-  border-radius: 10px;
+  width: 188px;
+  height: 188px;
+  padding: 16px;
+  background: #FFFFFF;
+  border-radius: 12px;
   border: 1px solid var(--border-gold);
+  display: block;
+  margin: 0 auto;
+  box-sizing: border-box;
+  image-rendering: crisp-edges;
 }
 
 .qr-card-link {

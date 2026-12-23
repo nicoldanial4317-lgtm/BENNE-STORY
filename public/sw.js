@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v8';
+const CACHE_VERSION = 'v9';
 const CACHE_NAME = `benne-story-${CACHE_VERSION}`;
 
 const SHELL_ASSETS = [
